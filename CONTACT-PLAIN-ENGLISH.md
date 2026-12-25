@@ -6,3 +6,6 @@ One contact shown.
 
 ## Step 2
 Give name, get phone instantly. No name, null.
+
+## Step 3
+Add contact, search name, list all.

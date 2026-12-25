@@ -9,3 +9,8 @@
 - What: HashMap<String,String>, put/get/containsKey/size
 - Learned: key=name, value=phone, get missing key = null
 - Result: PASS
+
+## Step 3 - Menu
+- What: loop menu, entrySet() list, Map.Entry getKey/getValue
+- Learned: HashMap order not guaranteed
+- Result: PASS
