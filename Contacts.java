@@ -8,7 +8,7 @@ public class Contacts {
         HashMap<String, String> contacts = new HashMap<>();
 
         while (true) {
-            System.out.println("\n1. Add  2. Search  3. List  4. Exit");
+            System.out.println("\n1. Add  2. Search  3. List  4. Delete  5. Exit");
             System.out.print("Choice: ");
             int choice = sc.nextInt();
             sc.nextLine();
@@ -18,8 +18,8 @@ public class Contacts {
                 String name = sc.nextLine();
                 System.out.print("Phone: ");
                 String phone = sc.nextLine();
-                contacts.put(name, phone);
-                System.out.println("Saved: " + name);
+                String old = contacts.put(name, phone);
+                System.out.println(old == null ? "Saved: " + name : "Updated: " + name + " old " + old);
             } else if (choice == 2) {
                 System.out.print("Search name: ");
                 String name = sc.nextLine();
@@ -34,6 +34,11 @@ public class Contacts {
                     System.out.println(e.getKey() + ": " + e.getValue());
                 }
             } else if (choice == 4) {
+                System.out.print("Delete name: ");
+                String name = sc.nextLine();
+                String removed = contacts.remove(name);
+                System.out.println(removed == null ? "Not found: " + name : "Deleted: " + name + " " + removed);
+            } else if (choice == 5) {
                 System.out.println("Bye");
                 break;
             } else {

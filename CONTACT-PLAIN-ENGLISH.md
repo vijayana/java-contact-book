@@ -9,3 +9,6 @@ Give name, get phone instantly. No name, null.
 
 ## Step 3
 Add contact, search name, list all.
+
+## Step 4
+Same name updates number. Delete removes contact.

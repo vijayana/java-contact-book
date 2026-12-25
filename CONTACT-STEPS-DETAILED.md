@@ -14,3 +14,8 @@
 - What: loop menu, entrySet() list, Map.Entry getKey/getValue
 - Learned: HashMap order not guaranteed
 - Result: PASS
+
+## Step 4 - Update Delete
+- What: put returns old value, remove returns removed value
+- Learned: same name overwrites, null means new / not found
+- Result: PASS
