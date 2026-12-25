@@ -19,3 +19,8 @@
 - What: put returns old value, remove returns removed value
 - Learned: same name overwrites, null means new / not found
 - Result: PASS
+
+## Step 5 - OOP
+- What: Contact.java, HashMap<String,Contact>, values() list
+- Learned: key for search, object for full details
+- Result: PASS

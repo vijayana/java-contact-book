@@ -12,3 +12,6 @@ Add contact, search name, list all.
 
 ## Step 4
 Same name updates number. Delete removes contact.
+
+## Step 5
+Each contact has name phone email, search by name.
