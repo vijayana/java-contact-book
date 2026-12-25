@@ -15,3 +15,6 @@ Same name updates number. Delete removes contact.
 
 ## Step 5
 Each contact has name phone email, search by name.
+
+## Step 6
+Contacts saved, still there next open.

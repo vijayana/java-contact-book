@@ -1,5 +1,5 @@
 # Contact Steps Detailed
-## Status: IN PROGRESS
+## Status: COMPLETED
 
 ## Step 1 - Variables
 - What: String name/phone/email
@@ -24,3 +24,8 @@
 - What: Contact.java, HashMap<String,Contact>, values() list
 - Learned: key for search, object for full details
 - Result: PASS
+
+## Step 6 - File Saving
+- What: contacts.txt name,phone,email, save after add/delete, load on start
+- Result: PASS
+## Status: COMPLETED
